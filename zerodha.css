@@ -1,0 +1,58 @@
+.navbar{
+    display: flex;
+    justify-content: space-between;
+    padding-left: 150px;
+    padding-right: 220px;
+}
+
+.rightnav{
+    padding-top: 10px;
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    font-size:11px;
+    cursor: pointer;
+    color: #666666;
+}
+
+#hovernav span:hover{
+    color:#387ed1;
+    transition: color 0.3s ease;
+}
+
+.font{
+    font-family: "Inter", sans-serif;
+}
+
+#link{
+    text-decoration: none; /* removes underline */
+    color: inherit;        /* uses parent’s text color */
+    display: inline-block; 
+}
+
+#Signup{
+    text-decoration: none; /* removes underline */
+    color: inherit;        /* uses parent’s text color */
+    display: inline-block; 
+}
+
+#About{
+    text-decoration: none; /* removes underline */
+    color: inherit;        /* uses parent’s text color */
+    display: inline-block; 
+}
+#Products{
+    text-decoration: none; /* removes underline */
+    color: inherit;        /* uses parent’s text color */
+    display: inline-block; 
+}
+#Pricing{
+    text-decoration: none; /* removes underline */
+    color: inherit;        /* uses parent’s text color */
+    display: inline-block; 
+}
+#Support{
+    text-decoration: none; /* removes underline */
+    color: inherit;        /* uses parent’s text color */
+    display: inline-block; 
+}
